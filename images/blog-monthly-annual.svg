@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f7fee7" />
+  <g transform="translate(100, 120)">
+    <rect x="0" y="0" width="460" height="390" rx="20" fill="#365314" />
+    <text x="40" y="75" fill="#bef264" font-family="system-ui, sans-serif" font-size="26" font-weight="700">推荐：月付试错</text>
+    <text x="40" y="140" fill="#ffffff" font-family="system-ui, sans-serif" font-size="40" font-weight="800">低投入验证</text>
+    <text x="40" y="205" fill="#ecfccb" font-family="system-ui, sans-serif" font-size="21">先测 1-2 个月晚高峰</text>
+    <text x="40" y="245" fill="#ecfccb" font-family="system-ui, sans-serif" font-size="21">随时切换不受捆绑</text>
+
+    <rect x="540" y="0" width="460" height="390" rx="20" fill="#d9f99d" stroke="#65a30d" stroke-width="3" />
+    <text x="580" y="75" fill="#3f6212" font-family="system-ui, sans-serif" font-size="26" font-weight="700">谨慎：直接年付</text>
+    <text x="580" y="140" fill="#1a2e05" font-family="system-ui, sans-serif" font-size="40" font-weight="800">存在不确定性</text>
+    <text x="580" y="205" fill="#365314" font-family="system-ui, sans-serif" font-size="21">线路波动与政策调整风险</text>
+    <text x="580" y="245" fill="#365314" font-family="system-ui, sans-serif" font-size="21">建议稳定 3 个月后再考虑</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g150" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d" />
+      <stop offset="100%" stop-color="#16a34a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g150)" />
+  <path d="M 740 420 L 820 330 L 900 370 L 980 250 L 1060 290 L 1140 190" fill="none" stroke="#86efac" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+  <rect x="80" y="95" width="230" height="42" rx="21" fill="#86efac" />
+  <text x="195" y="123" text-anchor="middle" fill="#14532d" font-family="system-ui, sans-serif" font-size="20" font-weight="800">教程 · 桌面端入门</text>
+  <text x="80" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">Clash Verge Rev </text>
+  <text x="80" y="308" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="800">Windows 订阅导入与规则分</text>
+  <text x="80" y="390" fill="#dcfce7" font-family="system-ui, sans-serif" font-size="26">Clash Verge Rev Windows 订阅导入与规则分流完</text>
+  <text x="80" y="545" fill="#dcfce7" font-family="system-ui, sans-serif" font-size="20" opacity="0.85">jichanga.blog · #151</text>
+</svg>

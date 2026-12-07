@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#1e293b" />
+  <rect x="680" y="80" width="440" height="470" rx="22" fill="#0f172a" stroke="#f59e0b" stroke-width="3" />
+  <text x="725" y="155" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="22" font-weight="700">ENTERPRISE GRADE</text>
+  <text x="725" y="235" fill="#ffffff" font-family="system-ui, sans-serif" font-size="56" font-weight="800">¥18/月</text>
+  <text x="725" y="300" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="28">180GB 月度流量</text>
+  <text x="725" y="355" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="22">单价仅 ¥0.10 / GB</text>
+  <rect x="725" y="415" width="350" height="72" rx="12" fill="#f59e0b" />
+  <text x="900" y="460" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="22" font-weight="800">高防骨干中转 + 专线</text>
+  <text x="80" y="220" fill="#ffffff" font-family="system-ui, sans-serif" font-size="52" font-weight="800">大佬云机场测评</text>
+  <text x="80" y="290" fill="#fde68a" font-family="system-ui, sans-serif" font-size="26">企业级高防骨干 · Hysteria2 支持</text>
+  <text x="80" y="370" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="22">晚高峰丢包率 &lt; 1% · 多线容灾调度</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fff7ed" />
+  <g transform="translate(100, 140)">
+    <circle cx="170" cy="175" r="145" fill="none" stroke="#fed7aa" stroke-width="40" />
+    <circle cx="170" cy="175" r="145" fill="none" stroke="#ea580c" stroke-width="40" stroke-dasharray="300 910" />
+    <text x="170" y="168" text-anchor="middle" fill="#9a3412" font-family="system-ui, sans-serif" font-size="52" font-weight="800">1x / 3x</text>
+    <text x="170" y="212" text-anchor="middle" fill="#c2410c" font-family="system-ui, sans-serif" font-size="20">真实流量换算</text>
+  </g>
+  <g transform="translate(520, 155)">
+    <text x="0" y="50" fill="#9a3412" font-family="system-ui, sans-serif" font-size="48" font-weight="800">机场流量倍率怎么算？</text>
+    <text x="0" y="110" fill="#c2410c" font-family="system-ui, sans-serif" font-size="26">同样标称 300GB，倍率不同实际差距 3 倍</text>
+    <rect x="0" y="160" width="560" height="58" rx="10" fill="#ffedd5" />
+    <text x="24" y="197" fill="#7c2d12" font-family="system-ui, sans-serif" font-size="22" font-weight="700">1x 倍率节点：用 1GB 扣 1GB（透明推荐）</text>
+    <rect x="0" y="236" width="560" height="58" rx="10" fill="#ea580c" />
+    <text x="24" y="273" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">3x 倍率节点：用 1GB 扣 3GB（注意折算）</text>
+  </g>
+</svg>

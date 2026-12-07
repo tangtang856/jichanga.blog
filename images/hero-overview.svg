@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#heroBg)" />
+  <g stroke="#334155" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="150" x2="1200" y2="150" />
+    <line x1="0" y1="315" x2="1200" y2="315" />
+    <line x1="0" y1="480" x2="1200" y2="480" />
+    <line x1="300" y1="0" x2="300" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="900" y1="0" x2="900" y2="630" />
+  </g>
+  <g fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.85">
+    <path d="M 180 420 Q 420 140 680 260 T 1040 180" />
+    <path d="M 180 420 Q 480 480 760 360 T 1040 420" stroke="#818cf8" />
+    <path d="M 420 220 Q 620 120 880 290" stroke="#2dd4bf" stroke-dasharray="8 8" />
+  </g>
+  <g>
+    <circle cx="180" cy="420" r="14" fill="#38bdf8" />
+    <circle cx="180" cy="420" r="26" fill="#38bdf8" opacity="0.2" />
+    <circle cx="420" cy="220" r="10" fill="#2dd4bf" />
+    <circle cx="680" cy="260" r="12" fill="#38bdf8" />
+    <circle cx="760" cy="360" r="11" fill="#818cf8" />
+    <circle cx="1040" cy="180" r="14" fill="#2dd4bf" />
+    <circle cx="1040" cy="180" r="28" fill="#2dd4bf" opacity="0.2" />
+    <circle cx="1040" cy="420" r="10" fill="#818cf8" />
+  </g>
+  <rect x="80" y="72" width="190" height="36" rx="18" fill="#0284c7" />
+  <text x="175" y="96" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="17" font-weight="700">jichanga.blog</text>
+  <text x="80" y="165" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="44" font-weight="800">全球节点实测与路由观察</text>
+  <text x="80" y="540" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="24">晚高峰延迟采样 · 性价比套餐筛选 · 透明测试记录</text>
+</svg>

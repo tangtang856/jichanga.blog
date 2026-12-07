@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#18181b" />
+  <rect x="80" y="100" width="1040" height="430" rx="22" fill="#27272a" stroke="#f43f5e" stroke-width="3" />
+  <text x="130" y="180" fill="#fb7185" font-family="system-ui, sans-serif" font-size="24" font-weight="800">AVOID PITFALLS</text>
+  <text x="130" y="250" fill="#ffffff" font-family="system-ui, sans-serif" font-size="48" font-weight="800">低价机场 4 大常见套路避坑</text>
+  <text x="130" y="330" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="24">✕ 只晒凌晨千兆跑分　　✕ 隐藏 3x-5x 高倍率</text>
+  <text x="130" y="385" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="24">✕ 强制年付不给月付　　✕ 忽略三网运营商差异</text>
+</svg>

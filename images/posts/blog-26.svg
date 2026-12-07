@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g130" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0764" />
+      <stop offset="100%" stop-color="#7e22ce" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g130)" />
+  <path d="M 0 460 Q 320 350 640 440 T 1200 380 L 1200 630 L 0 630 Z" fill="#e879f9" opacity="0.18"/>
+  <rect x="80" y="95" width="230" height="42" rx="21" fill="#e879f9" />
+  <text x="195" y="123" text-anchor="middle" fill="#3b0764" font-family="system-ui, sans-serif" font-size="20" font-weight="800">博客 · 避坑指南</text>
+  <text x="80" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">低价月付套餐常见限制盘点：设备数</text>
+  <text x="80" y="308" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="800">、倍率与高峰限速</text>
+  <text x="80" y="390" fill="#f3e8ff" font-family="system-ui, sans-serif" font-size="26">低价月付套餐常见限制盘点：设备数、倍率与高峰限速</text>
+  <text x="80" y="545" fill="#f3e8ff" font-family="system-ui, sans-serif" font-size="20" opacity="0.85">jichanga.blog · #131</text>
+</svg>

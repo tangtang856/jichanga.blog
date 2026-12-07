@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="tuijianBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed" />
+      <stop offset="100%" stop-color="#fed7aa" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#tuijianBg)" />
+  <circle cx="1060" cy="120" r="220" fill="#fb923c" opacity="0.22" />
+  <circle cx="960" cy="520" r="180" fill="#ea580c" opacity="0.14" />
+  <!-- Ascending price-tier bars on right -->
+  <g transform="translate(690, 140)">
+    <rect x="0" y="210" width="110" height="160" rx="14" fill="#fdba74" />
+    <text x="55" y="255" text-anchor="middle" fill="#7c2d12" font-family="system-ui, sans-serif" font-size="24" font-weight="800">¥9.9</text>
+    <text x="55" y="290" text-anchor="middle" fill="#9a3412" font-family="system-ui, sans-serif" font-size="16">轻量入门</text>
+
+    <rect x="135" y="120" width="120" height="250" rx="14" fill="#ea580c" />
+    <text x="195" y="170" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="26" font-weight="800">¥15</text>
+    <text x="195" y="205" text-anchor="middle" fill="#ffedd5" font-family="system-ui, sans-serif" font-size="16">主力推荐</text>
+
+    <rect x="280" y="40" width="115" height="330" rx="14" fill="#9a3412" />
+    <text x="337" y="95" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="800">¥25</text>
+    <text x="337" y="130" text-anchor="middle" fill="#fed7aa" font-family="system-ui, sans-serif" font-size="16">专线稳定</text>
+  </g>
+  <rect x="80" y="120" width="150" height="38" rx="8" fill="#ea580c" />
+  <text x="155" y="145" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">预算分级</text>
+  <text x="80" y="245" fill="#7c2d12" font-family="system-ui, sans-serif" font-size="50" font-weight="800">便宜机场推荐</text>
+  <text x="80" y="310" fill="#9a3412" font-family="system-ui, sans-serif" font-size="28" font-weight="600">按月付预算与场景精准匹配</text>
+  <text x="80" y="410" fill="#7c2d12" font-family="system-ui, sans-serif" font-size="22">10元内尝鲜 · 10-25元主力 · 按量备用</text>
+</svg>

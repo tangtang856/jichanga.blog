@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fdf4ff" />
+  <text x="90" y="125" fill="#701a75" font-family="system-ui, sans-serif" font-size="46" font-weight="800">直连 vs BGP中转 vs IPLC专线</text>
+  <text x="90" y="175" fill="#a21caf" font-family="system-ui, sans-serif" font-size="24">三种机场线路传输路径对比</text>
+  <g transform="translate(90, 230)">
+    <rect x="0" y="0" width="1020" height="86" rx="14" fill="#fae8ff" stroke="#d946ef" stroke-width="2" />
+    <text x="30" y="52" fill="#701a75" font-family="system-ui, sans-serif" font-size="24" font-weight="700">1. 普通直连：本地宽带 ──────── 公网出口 ──────── 海外落地</text>
+    <rect x="0" y="115" width="1020" height="86" rx="14" fill="#e879f9" />
+    <text x="30" y="167" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">2. BGP中转：本地宽带 ──▶ 国内BGP入口 ──▶ 转发海外落地</text>
+    <rect x="0" y="230" width="1020" height="86" rx="14" fill="#701a75" />
+    <text x="30" y="282" fill="#fdf4ff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">3. IPLC专线：本地宽带 ──▶ 运营商内网专线 ──▶ 海外落地</text>
+  </g>
+</svg>

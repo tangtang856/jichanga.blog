@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#2e1065" />
+  <text x="90" y="125" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">电信 · 联通 · 移动 三网体验差异</text>
+  <g transform="translate(90, 195)">
+    <rect x="0" y="0" width="1020" height="90" rx="14" fill="#4c1d95" />
+    <text x="32" y="55" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="24" font-weight="700">中国电信：晚高峰公网拥堵明显 → 优先选 BGP 中转或专线</text>
+    <rect x="0" y="120" width="1020" height="90" rx="14" fill="#6d28d9" />
+    <text x="32" y="175" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">中国联通：日韩/美西直连较友好 → 晚高峰仍建议多线中转</text>
+    <rect x="0" y="240" width="1020" height="90" rx="14" fill="#8b5cf6" />
+    <text x="32" y="295" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">中国移动：部分地区港新友好 → 注意避开时段 QoS 限速</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g1)" />
+  <g fill="none" stroke="#5eead4" stroke-width="3" opacity="0.28"><circle cx="960" cy="315" r="90"/><circle cx="960" cy="315" r="145"/><circle cx="960" cy="315" r="200"/></g>
+  <rect x="80" y="95" width="230" height="42" rx="21" fill="#5eead4" />
+  <text x="195" y="123" text-anchor="middle" fill="#064e3b" font-family="system-ui, sans-serif" font-size="20" font-weight="800">机场推荐</text>
+  <text x="80" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">15 元以内高性价比机场推荐：日</text>
+  <text x="80" y="308" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="800">均不到 5 毛钱</text>
+  <text x="80" y="390" fill="#ccfbf1" font-family="system-ui, sans-serif" font-size="26">暮光网络 ¥20 /月起 · 无忧 ¥19 /月起</text>
+  <text x="80" y="545" fill="#ccfbf1" font-family="system-ui, sans-serif" font-size="20" opacity="0.85">jichanga.blog · #002</text>
+</svg>

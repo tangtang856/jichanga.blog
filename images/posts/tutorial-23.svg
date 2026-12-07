@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g172" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#365314" />
+      <stop offset="100%" stop-color="#65a30d" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g172)" />
+  <g stroke="#d9f99d" stroke-width="2" opacity="0.2"><line x1="760" y1="0" x2="1200" y2="440"/><line x1="860" y1="0" x2="1200" y2="340"/><line x1="660" y1="0" x2="1200" y2="540"/></g>
+  <rect x="80" y="95" width="230" height="42" rx="21" fill="#d9f99d" />
+  <text x="195" y="123" text-anchor="middle" fill="#365314" font-family="system-ui, sans-serif" font-size="20" font-weight="800">教程 · 排障指南</text>
+  <text x="80" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">系统时间误差导致 VLESS /</text>
+  <text x="80" y="308" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="800"> Trojan 握手失败修复教程</text>
+  <text x="80" y="390" fill="#ecfccb" font-family="system-ui, sans-serif" font-size="26">系统时间误差导致 VLESS / Trojan 握手失败修复教程</text>
+  <text x="80" y="545" fill="#ecfccb" font-family="system-ui, sans-serif" font-size="20" opacity="0.85">jichanga.blog · #173</text>
+</svg>

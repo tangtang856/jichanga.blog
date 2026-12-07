@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="yxrBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#022c22" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#yxrBg)" />
+  <g transform="translate(920, 315)" fill="none" stroke="#34d399" stroke-width="3">
+    <circle cx="0" cy="0" r="190" opacity="0.25" />
+    <circle cx="0" cy="0" r="145" opacity="0.45" />
+    <circle cx="0" cy="0" r="100" opacity="0.75" />
+    <circle cx="0" cy="0" r="55" fill="#10b981" opacity="0.3" />
+    <text x="0" y="10" text-anchor="middle" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="34" font-weight="800" stroke="none">9.6</text>
+  </g>
+  <rect x="80" y="110" width="160" height="36" rx="18" fill="#10b981" />
+  <text x="160" y="134" text-anchor="middle" fill="#022c22" font-family="system-ui, sans-serif" font-size="18" font-weight="800">IEPL 纯专线</text>
+  <text x="80" y="225" fill="#ffffff" font-family="system-ui, sans-serif" font-size="52" font-weight="800">隐形人机场深度测评</text>
+  <text x="80" y="295" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="26">¥24/月起 · 144GB/月 · ¥0.167/GB</text>
+  <text x="80" y="410" fill="#d1fae5" font-family="system-ui, sans-serif" font-size="22">晚高峰低丢包 · 适合重度办公与流媒体</text>
+</svg>

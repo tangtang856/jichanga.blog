@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="fmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0764" />
+      <stop offset="100%" stop-color="#9333ea" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#fmBg)" />
+  <circle cx="960" cy="240" r="190" fill="#a855f7" opacity="0.22" />
+  <circle cx="960" cy="240" r="120" fill="#c084fc" opacity="0.25" />
+  <rect x="80" y="100" width="210" height="36" rx="18" fill="#e9d5ff" />
+  <text x="185" y="124" text-anchor="middle" fill="#3b0764" font-family="system-ui, sans-serif" font-size="18" font-weight="800">IEPL + 优质中转</text>
+  <text x="80" y="215" fill="#ffffff" font-family="system-ui, sans-serif" font-size="52" font-weight="800">飞猫云 FlyCat 测评</text>
+  <text x="80" y="285" fill="#f3e8ff" font-family="system-ui, sans-serif" font-size="28">¥7/月起 · 150GB/月 · ¥0.047/GB</text>
+  <rect x="80" y="365" width="520" height="90" rx="14" fill="#581c87" stroke="#d8b4fe" stroke-width="2" />
+  <text x="115" y="420" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">新手入门优选 · 一键导入订阅 · 高性价比</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#115e59" />
+  <circle cx="930" cy="315" r="165" fill="#0f766e" stroke="#5eead4" stroke-width="8" />
+  <line x1="930" y1="315" x2="930" y2="205" stroke="#ffffff" stroke-width="10" stroke-linecap="round" />
+  <line x1="930" y1="315" x2="1015" y2="355" stroke="#fde047" stroke-width="10" stroke-linecap="round" />
+  <text x="930" y="425" text-anchor="middle" fill="#ccfbf1" font-family="system-ui, sans-serif" font-size="22" font-weight="700">20:00 - 23:30</text>
+  <text x="90" y="210" fill="#ffffff" font-family="system-ui, sans-serif" font-size="50" font-weight="800">我们的节点测评方法</text>
+  <text x="90" y="280" fill="#99f6e4" font-family="system-ui, sans-serif" font-size="26">固定晚高峰采样 · 标注宽带环境 · 真实起播</text>
+  <text x="90" y="365" fill="#5eead4" font-family="system-ui, sans-serif" font-size="22">每一项指标均注明适用时间与数据来源</text>
+</svg>

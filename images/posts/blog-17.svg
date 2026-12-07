@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g121" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#3f3f46" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g121)" />
+  <g fill="none" stroke="#f43f5e" stroke-width="3" opacity="0.28"><circle cx="960" cy="315" r="90"/><circle cx="960" cy="315" r="145"/><circle cx="960" cy="315" r="200"/></g>
+  <rect x="80" y="95" width="230" height="42" rx="21" fill="#f43f5e" />
+  <text x="195" y="123" text-anchor="middle" fill="#18181b" font-family="system-ui, sans-serif" font-size="20" font-weight="800">博客 · 选购经验</text>
+  <text x="80" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">流量用得特别快？检查是不是全局模</text>
+  <text x="80" y="308" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="800">式或高倍率节点导致的</text>
+  <text x="80" y="390" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="26">流量用得特别快？检查是不是全局模式或高倍率节点导致的</text>
+  <text x="80" y="545" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="20" opacity="0.85">jichanga.blog · #122</text>
+</svg>

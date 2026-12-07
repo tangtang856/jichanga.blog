@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g163" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g163)" />
+  <g fill="#fdba74" opacity="0.2"><rect x="820" y="130" width="60" height="360" rx="12"/><rect x="910" y="210" width="60" height="280" rx="12"/><rect x="1000" y="160" width="60" height="330" rx="12"/></g>
+  <rect x="80" y="95" width="230" height="42" rx="21" fill="#fdba74" />
+  <text x="195" y="123" text-anchor="middle" fill="#7c2d12" font-family="system-ui, sans-serif" font-size="20" font-weight="800">教程 · 规则分流</text>
+  <text x="80" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">国内网站与网盘直连分流设置，避免</text>
+  <text x="80" y="308" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="800">误耗机场流量</text>
+  <text x="80" y="390" fill="#ffedd5" font-family="system-ui, sans-serif" font-size="26">国内网站与网盘直连分流设置，避免误耗机场流量</text>
+  <text x="80" y="545" fill="#ffedd5" font-family="system-ui, sans-serif" font-size="20" opacity="0.85">jichanga.blog · #164</text>
+</svg>

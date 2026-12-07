@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g125" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#701a75" />
+      <stop offset="100%" stop-color="#c026d3" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g125)" />
+  <g transform="translate(820, 140) rotate(12)" fill="none" stroke="#f5d0fe" stroke-width="4" opacity="0.25"><rect x="0" y="0" width="240" height="240" rx="28"/><rect x="40" y="40" width="240" height="240" rx="28"/></g>
+  <rect x="80" y="95" width="230" height="42" rx="21" fill="#f5d0fe" />
+  <text x="195" y="123" text-anchor="middle" fill="#701a75" font-family="system-ui, sans-serif" font-size="20" font-weight="800">博客 · 避坑指南</text>
+  <text x="80" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="46" font-weight="800">新加坡、香港、日本、美国节点分别</text>
+  <text x="80" y="308" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="800">适合什么业务场景？</text>
+  <text x="80" y="390" fill="#fae8ff" font-family="system-ui, sans-serif" font-size="26">新加坡、香港、日本、美国节点分别适合什么业务场景？</text>
+  <text x="80" y="545" fill="#fae8ff" font-family="system-ui, sans-serif" font-size="20" opacity="0.85">jichanga.blog · #126</text>
+</svg>
